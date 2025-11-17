@@ -1,7 +1,8 @@
 fastapi
 uvicorn
+openai
 numpy
+python-dotenv
 faiss-cpu
 requests
-openai
-python-dotenv
+pydantic
